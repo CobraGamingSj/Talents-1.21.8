@@ -1,0 +1,20 @@
+{
+	"required": true,
+	"package": "net.cobra.talents.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+      "ArrowEntityMixin",
+      "BowItemMixin",
+      "ExampleMixin",
+      "LivingEntityMixin",
+      "PlayerEntityMixin",
+      "ServerPlayerEntityMixin"
+
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
